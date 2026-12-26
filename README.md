@@ -1,0 +1,2 @@
+# mg-product
+lab: product
